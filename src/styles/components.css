@@ -1,0 +1,7 @@
+/* Add component-specific styles here if needed */
+.alert-message {
+  transition: all 0.3s ease-in-out;
+}
+.carousel-image {
+  object-fit: cover;
+}
